@@ -1,0 +1,2 @@
+Initial SVG snapshot derived from profile-3d-contrib/profile-night-view.svg on main, period 2025-12-14–2026-12-15 (período exibido no SVG de origem). Recolored to grayscale and removed original animation. Single sweep uses reduced-motion CSS. Initial analytics reads real contribution total from snapshot and public PR count from GitHub search on 2026-12-14.
+The initial 3D view is a historical snapshot, not a live count. Subsequent successful runs replace it with a public GitHub GraphQL calendar. Counts can differ with token visibility. No fake activity is generated.

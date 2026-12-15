@@ -1,0 +1,45 @@
+name: Update Salles Dev profile
+
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: salles-profile-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generate actual activity assets
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+        run: |
+          node --check scripts/generate-profile.mjs
+          node scripts/generate-profile.mjs
+          python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          for path in [*Path('assets/contributions').glob('*.svg'), *Path('assets/analytics').glob('*.svg')]:
+              ET.parse(path)
+              assert path.stat().st_size > 100, str(path)
+          PY
+      - name: Commit valid assets only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/contributions/*.svg assets/analytics/*.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'chore(profile): refresh GitHub activity assets'
+          git push
