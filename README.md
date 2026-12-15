@@ -50,13 +50,6 @@ PostgreSQL · MySQL · SQL Server · Redis
 
 Docker · Linux · Git · GitHub · GitHub Actions · Vercel · n8n · Figma · OpenAI
 
-## Projetos
-
-- **[MIRRO](https://github.com/xsalles/mirro)** — guarda-roupa digital local-first e provador virtual determinístico. Next.js, TypeScript, Three.js e WebAssembly.
-- **[Inventrix](https://github.com/xsalles/inventrix-frontEnd)** — interface para monitoramento em tempo real. Next.js e React.
-
-[Ver todos os repositórios](https://github.com/xsalles?tab=repositories)
-
 ## GitHub activity
 
 <div align="center">
@@ -69,8 +62,6 @@ Docker · Linux · Git · GitHub · GitHub Actions · Vercel · n8n · Figma · 
     <img src="./assets/contributions/activity-light.svg" width="760" alt="Histórico de contribuições do GitHub">
   </picture>
 </div>
-
-[Sem animação — tema escuro](./assets/contributions/static-dark.svg) · [tema claro](./assets/contributions/static-light.svg)
 
 ---
 
