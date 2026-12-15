@@ -41,14 +41,14 @@ for(const theme of ['dark','light']){
  const footer=txt(22,217,'Atividade registrada no calendário do GitHub',12,500,muted)+txt(738,217,'MENOS  →  MAIS',11,700,muted,'text-anchor="end"');
  const motion='<style>@media(prefers-reduced-motion:no-preference){.scan{animation:scan 4.5s linear 1 forwards}@keyframes scan{0%{transform:translateX(-50px);opacity:0}15%{opacity:.22}85%{opacity:.22}100%{transform:translateX(740px);opacity:0}}}</style><rect class="scan" x="0" y="86" width="38" height="107" fill="'+fg+'" opacity="0" pointer-events="none"/>';
  output.set('assets/contributions/static-'+theme+'.svg',svg(235,'Calendário real de contribuições: '+fmt(cal.totalContributions),intro+cells+footer));
- output.set('assets/contributions/activity-'+theme+'.svg',svg(235,'Calendário real de contribuições: '+fmt(cal.totalContributions),intro+cells+motion+footer));
+ output.set('assets/contributions/calendar-transparent-'+theme+'.svg',svg(235,'Calendário real de contribuições: '+fmt(cal.totalContributions),intro+cells+motion+footer));
  let analytics=txt(22,30,'GITHUB / DEVELOPMENT ACTIVITY',13,800,muted,'letter-spacing="1.5"');
  const metrics=[[cal.totalContributions,'CONTRIBUIÇÕES'],[c.totalCommitContributions,'CONTRIB. DE COMMIT'],[c.totalPullRequestContributions,'CONTRIB. DE PR'],[u.repositories.totalCount,'REPOS PÚBLICOS']];
  metrics.forEach(([v,name],i)=>{const x=22+(i%2)*360,y=55+Math.floor(i/2)*85;analytics+=txt(x+10,y+38,fmt(v),34,900,fg,'font-style="italic"')+txt(x+10,y+58,name,11,700,muted);});
  analytics+=txt(22,243,'LINGUAGEM PRINCIPAL · NÚMERO DE REPOSITÓRIOS PÚBLICOS',11,750,muted);
  ranked.forEach(([name,count],i)=>{const x=22+i*143;analytics+=txt(x,271,name.slice(0,18),13,700,fg)+txt(x,290,String(count),12,500,muted);});
  analytics+=txt(22,308,'Contribuições, commits e PRs: período do calendário. Repositórios: total atual.',10,500,muted);
- output.set('assets/analytics/analytics-'+theme+'.svg',svg(315,'Métricas reais do GitHub: '+metrics.map(([v,n])=>n+' '+v).join('; '),analytics));
+ output.set('assets/analytics/overview-transparent-'+theme+'.svg',svg(315,'Métricas reais do GitHub: '+metrics.map(([v,n])=>n+' '+v).join('; '),analytics));
 }
 // All requests and validation finish before writing. CI only commits on success.
 for(const [path,contents] of output){await mkdir(dirname(path),{recursive:true});await writeFile(path+'.tmp',contents,'utf8');}
