@@ -54,12 +54,12 @@ Docker · Linux · Git · GitHub · GitHub Actions · Vercel · n8n · Figma · 
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/analytics-dark.svg">
-    <img src="./assets/analytics/analytics-light.svg" width="760" alt="Indicadores de atividade do GitHub">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/overview-transparent-dark.svg">
+    <img src="./assets/analytics/overview-transparent-light.svg" width="760" alt="Indicadores de atividade do GitHub">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/activity-dark.svg">
-    <img src="./assets/contributions/activity-light.svg" width="760" alt="Histórico de contribuições do GitHub">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/calendar-transparent-dark.svg">
+    <img src="./assets/contributions/calendar-transparent-light.svg" width="760" alt="Histórico de contribuições do GitHub">
   </picture>
 </div>
 
