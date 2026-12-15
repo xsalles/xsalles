@@ -1,71 +1,111 @@
 <div align="center">
+
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/salles-dev-dark.svg">
-<img src="./assets/salles-dev-light.svg" width="100%" alt="Salles Dev — Pedro Sales, desenvolvedor full stack">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero/hero-dark.svg">
+  <img src="./assets/hero/hero-light.svg" width="760" alt="Pedro Sales — Salles Dev — Full Stack Developer">
 </picture>
 
-<a href="https://salles.dev.br"><img alt="Portfólio" src="https://img.shields.io/badge/PORTFÓLIO-111111?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"></a>
-<a href="https://www.linkedin.com/in/pedro-sales-00090a274/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge"></a>
-<a href="mailto:xs.salles@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/CONTATO-111111?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+[Portfólio](https://salles.dev.br) · [LinkedIn](https://www.linkedin.com/in/pedro-henrique-moreira-sales) · [Contato](mailto:xs.salles@gmail.com)
 
 </div>
 
-## Prazer, sou o Pedro.
+# Pedro Sales
 
-Desenvolvedor full stack. Construo produtos digitais da interface à infraestrutura, conectando engenharia, design e automação para resolver problemas reais.
+Sou desenvolvedor full stack. Construo sistemas e produtos digitais da interface à infraestrutura, conectando engenharia, design e automação para resolver problemas reais.
 
-<table width="100%">
-<tr><td width="50%"><h3>Full Stack</h3>Aplicações web, APIs e regras de negócio.</td><td width="50%"><h3>Produto & Design</h3>Interfaces acessíveis, fluxos e experiência de uso.</td></tr>
-<tr><td><h3>Automação</h3>n8n, webhooks e integração entre sistemas.</td><td><h3>Dados & Engenharia</h3>Arquitetura, bancos de dados e infraestrutura.</td></tr>
-</table>
+## What I build
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/services/bento-dark.svg">
+  <img src="./assets/services/bento-light.svg" width="760" alt="Full stack; product design e UI/UX; automação e integrações; APIs e arquitetura; dados; infraestrutura e DevOps.">
+</picture>
 
 ## Technology stack
 
-<table>
-<tr><td><strong>Interfaces</strong></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,angular,tailwind&amp;theme=dark"><img src="https://skillicons.dev/icons?i=react,nextjs,ts,angular,tailwind&amp;theme=light" alt="react, nextjs, ts, angular, tailwind" height="42"></picture></td></tr>
-<tr><td><strong>Back-end</strong></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,nestjs,python,java,dotnet&amp;theme=dark"><img src="https://skillicons.dev/icons?i=nodejs,nestjs,python,java,dotnet&amp;theme=light" alt="nodejs, nestjs, python, java, dotnet" height="42"></picture></td></tr>
-<tr><td><strong>Dados & infraestrutura</strong></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,linux&amp;theme=dark"><img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,linux&amp;theme=light" alt="postgres, mysql, redis, docker, linux" height="42"></picture></td></tr>
-<tr><td><strong>Ferramentas</strong></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,figma,vercel&amp;theme=dark"><img src="https://skillicons.dev/icons?i=git,github,githubactions,figma,vercel&amp;theme=light" alt="git, github, githubactions, figma, vercel" height="42"></picture></td></tr>
-<tr><td><strong>Automação</strong></td><td><img src="https://img.shields.io/badge/n8n-111111?style=for-the-badge&amp;logo=n8n&amp;logoColor=white" alt="n8n"></td></tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack/stack-dark.svg">
+  <img src="./assets/stack/stack-light.svg" width="760" alt="React, Next.js, TypeScript, JavaScript, Angular, Tailwind CSS, Node.js, NestJS, Python, Java, Spring Boot, C#, .NET, PostgreSQL, MySQL, SQL Server, Redis, Docker, Linux, Git, GitHub, GitHub Actions, Vercel, n8n, Figma, OpenAI">
+</picture>
+
+<details>
+<summary>Tecnologias por especialidade (texto)</summary>
+
+- **FRONTEND:** React, Next.js, TypeScript, JavaScript, Angular, Tailwind CSS.
+- **BACKEND:** Node.js, NestJS, Python, Java, Spring Boot, C#, .NET.
+- **DADOS:** PostgreSQL, MySQL, SQL Server, Redis.
+- **INFRAESTRUTURA:** Docker, Linux, Git, GitHub, GitHub Actions, Vercel.
+- **AUTOMAÇÃO & DESIGN:** n8n, Figma, OpenAI.
+
+</details>
 
 ## Selected work
 
-<table width="100%">
-<tr><td width="33%"><h3><a href="https://github.com/xsalles/mirro">MIRRO ↗</a></h3>Provador virtual e guarda-roupa digital local-first.<br><br><code>3D</code> <code>TypeScript</code></td><td width="33%"><h3>PlakaLink</h3>Conectando negócios e clientes por NFC e QR Code.<br><br><code>Full Stack</code> <code>NFC</code></td><td width="33%"><h3>Vitta-One</h3>Gestão clínica, agendas e jornadas de atendimento.<br><br><code>React</code> <code>APIs</code></td></tr>
-</table>
+<a href="https://github.com/xsalles/mirro">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/mirro-dark.svg">
+  <img src="./assets/projects/mirro-light.svg" width="760" alt="MIRRO — diagrama técnico de captura, malha e simulação 3D">
+</picture>
+</a>
 
-<a href="https://github.com/xsalles?tab=repositories">Explorar repositórios ↗</a>
+**[MIRRO](https://github.com/xsalles/mirro)** — experimento de provador virtual determinístico e guarda-roupa local-first. Next.js, TypeScript, Three.js e WebAssembly.
+
+<a href="https://github.com/xsalles/inventrix-frontEnd">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/inventrix-dark.svg">
+  <img src="./assets/projects/inventrix-light.svg" width="760" alt="Inventrix — diagrama técnico de monitoramento">
+</picture>
+</a>
+
+**[Inventrix](https://github.com/xsalles/inventrix-frontEnd)** — monitoramento em tempo real; interface Next.js e React.
+
+*As ilustrações são diagramas técnicos, não capturas das aplicações.*
+
+[Explorar repositórios públicos](https://github.com/xsalles?tab=repositories)
 
 ## Professional journey
 
-**Desenvolvedor de Sistemas** — Kiraly Advocacia  
-Sistemas internos, integrações e automações.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/experience/journey-dark.svg">
+  <img src="./assets/experience/journey-light.svg" width="760" alt="Timeline: Kiraly Advocacia, TIVIT, ToqueAi, Inventrix, Faculdade Impacta e SENAI Suíço-Brasileira.">
+</picture>
 
-**Sistemas de Informação** — Faculdade Impacta  
-Graduação em andamento.
+<details>
+<summary>Trajetória em texto</summary>
 
-**Desenvolvimento de Sistemas** — SENAI Suíço-Brasileira  
-Formação técnica.
+- **Kiraly Advocacia** — Desenvolvedor de Sistemas Jr. (MAI 2026 — PRESENTE).
+- **TIVIT** — Front-end e UI/UX · projeto acadêmico (SET 2025 — JAN 2026).
+- **ToqueAi** — Front-end Developer · freelance (JUN — JUL 2025).
+- **Inventrix** — Full Stack Developer · freelance (MAI — JUL 2025).
+- **Faculdade Impacta** — Sistemas de Informação (FORMAÇÃO).
+- **SENAI Suíço-Brasileira** — Técnico em Desenvolvimento de Sistemas (FORMAÇÃO).
+
+</details>
 
 ## Always building
 
-<div align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github.com/xsalles/xsalles/raw/refs/heads/output/github-contribution-grid-snake-dark.svg">
-<img alt="Animação das contribuições reais do GitHub" src="https://github.com/xsalles/xsalles/raw/refs/heads/output/github-contribution-grid-snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/activity-dark.svg">
+  <img src="./assets/contributions/activity-light.svg" width="760" alt="Histórico real de contribuições do GitHub em escala de cinza.">
 </picture>
 
-<a href="https://github.com/xsalles"><img width="49%" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=xsalles&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;rank_icon=github"></a>
-<a href="https://github.com/xsalles?tab=repositories"><img width="49%" alt="Linguagens dos repositórios públicos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xsalles&amp;layout=compact&amp;theme=transparent&amp;hide_border=true"></a>
-</div>
+[Versão estática das contribuições (sem movimento)](./assets/contributions/static-dark.svg) · [Perfil no GitHub](https://github.com/xsalles)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/analytics-dark.svg">
+  <img src="./assets/analytics/analytics-light.svg" width="760" alt="Indicadores reais do GitHub, com período e escopo identificados.">
+</picture>
 
 ---
 
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/logo.svg"><img src="./assets/logo-light.svg" width="64" alt="Logo original XS"></picture>
 
-<strong>Software com intenção.</strong>
+<a href="https://salles.dev.br">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer/footer-dark.svg">
+  <img src="./assets/footer/footer-light.svg" width="760" alt="Salles Dev — software com intenção">
+</picture>
+</a>
 
-<a href="https://salles.dev.br">salles.dev.br ↗</a>
+[Portfólio](https://salles.dev.br) · [LinkedIn](https://www.linkedin.com/in/pedro-henrique-moreira-sales) · [E-mail](mailto:xs.salles@gmail.com)
+
 </div>

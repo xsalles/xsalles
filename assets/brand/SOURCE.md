@@ -1,0 +1,1 @@
+Original vector: portfolio/components/BrandLogo.tsx, xsalles/salles.dev develop (bb3a6c773e17c65e8d05359361cca4889aaaa979). Path and fill rule unchanged. Typography is Inter-inspired with system fallback; no font files embedded.

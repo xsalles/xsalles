@@ -1,0 +1,1 @@
+Initial SVG snapshot derived from profile-3d-contrib/profile-night-view.svg on main, period 2025-12-14–2026-12-13. Recolored to grayscale and removed original animation. Single sweep uses reduced-motion CSS. Initial analytics reads real contribution total from snapshot and public PR count from GitHub search on 2026-12-14.
