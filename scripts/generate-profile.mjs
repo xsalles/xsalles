@@ -34,17 +34,17 @@ const rect=(x,y,w,h,f,s='none')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height
 const fmt=v=>v.toLocaleString('pt-BR');
 const output=new Map();
 for(const theme of ['dark','light']){
- const dark=theme==='dark',bg=dark?'#080808':'#ffffff',fg=dark?'#ffffff':'#080808',muted=dark?'#b8b8b8':'#505050',rule=dark?'#343434':'#d4d4d4';
- const colors=dark?['#242424','#555555','#888888','#bbbbbb','#ffffff']:['#eeeeee','#bdbdbd','#858585','#484848','#111111'];
+ const dark=theme==='dark',bg='none',fg=dark?'#e6edf3':'#1f2328',muted=dark?'#a0a8b2':'#57606a',rule=dark?'#30363d':'#d0d7de';
+ const colors=dark?['#252b33','#505963','#7d8793','#b2bbc5','#e6edf3']:['#ebedf0','#c1c6cd','#929aa4','#616975','#24292f'];
  let cells='';cal.weeks.forEach((w,i)=>w.contributionDays.forEach(d=>{const k=levels.indexOf(d.contributionLevel);if(k<0||!Number.isInteger(d.contributionCount)||d.contributionCount<0)throw new Error('Invalid contribution day');const row=new Date(d.date+'T00:00:00Z').getUTCDay();cells+='<rect x="'+(22+i*13.25)+'" y="'+(88+row*15)+'" width="11" height="12" rx="1" fill="'+colors[k]+'"><title>'+esc(d.date+': '+d.contributionCount+' contribuições')+'</title></rect>';}));
- const intro=rect(0,0,760,235,bg,rule)+txt(22,30,'ALWAYS BUILDING',13,800,muted,'letter-spacing="1.8"')+txt(22,65,fmt(cal.totalContributions)+' contribuições',28,850,fg)+txt(738,30,dates[0]+' / '+dates.at(-1),11,600,muted,'text-anchor="end"');
+ const intro=txt(22,30,'ALWAYS BUILDING',13,800,muted,'letter-spacing="1.8"')+txt(22,65,fmt(cal.totalContributions)+' contribuições',28,850,fg)+txt(738,30,dates[0]+' / '+dates.at(-1),11,600,muted,'text-anchor="end"');
  const footer=txt(22,217,'Atividade registrada no calendário do GitHub',12,500,muted)+txt(738,217,'MENOS  →  MAIS',11,700,muted,'text-anchor="end"');
  const motion='<style>@media(prefers-reduced-motion:no-preference){.scan{animation:scan 4.5s linear 1 forwards}@keyframes scan{0%{transform:translateX(-50px);opacity:0}15%{opacity:.22}85%{opacity:.22}100%{transform:translateX(740px);opacity:0}}}</style><rect class="scan" x="0" y="86" width="38" height="107" fill="'+fg+'" opacity="0" pointer-events="none"/>';
  output.set('assets/contributions/static-'+theme+'.svg',svg(235,'Calendário real de contribuições: '+fmt(cal.totalContributions),intro+cells+footer));
  output.set('assets/contributions/activity-'+theme+'.svg',svg(235,'Calendário real de contribuições: '+fmt(cal.totalContributions),intro+cells+motion+footer));
- let analytics=rect(0,0,760,315,bg,rule)+txt(22,30,'GITHUB / DEVELOPMENT ACTIVITY',13,800,muted,'letter-spacing="1.5"');
+ let analytics=txt(22,30,'GITHUB / DEVELOPMENT ACTIVITY',13,800,muted,'letter-spacing="1.5"');
  const metrics=[[cal.totalContributions,'CONTRIBUIÇÕES'],[c.totalCommitContributions,'CONTRIB. DE COMMIT'],[c.totalPullRequestContributions,'CONTRIB. DE PR'],[u.repositories.totalCount,'REPOS PÚBLICOS']];
- metrics.forEach(([v,name],i)=>{const x=22+(i%2)*360,y=55+Math.floor(i/2)*85;analytics+=rect(x,y,338,70,bg,rule)+txt(x+10,y+38,fmt(v),34,900,fg,'font-style="italic"')+txt(x+10,y+58,name,11,700,muted);});
+ metrics.forEach(([v,name],i)=>{const x=22+(i%2)*360,y=55+Math.floor(i/2)*85;analytics+=txt(x+10,y+38,fmt(v),34,900,fg,'font-style="italic"')+txt(x+10,y+58,name,11,700,muted);});
  analytics+=txt(22,243,'LINGUAGEM PRINCIPAL · NÚMERO DE REPOSITÓRIOS PÚBLICOS',11,750,muted);
  ranked.forEach(([name,count],i)=>{const x=22+i*143;analytics+=txt(x,271,name.slice(0,18),13,700,fg)+txt(x,290,String(count),12,500,muted);});
  analytics+=txt(22,308,'Contribuições, commits e PRs: período do calendário. Repositórios: total atual.',10,500,muted);
