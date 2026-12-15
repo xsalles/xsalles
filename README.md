@@ -1,92 +1,71 @@
-# Salles Dev
+<div align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="./assets/salles-dev-dark.svg">
+<img src="./assets/salles-dev-light.svg" width="100%" alt="Salles Dev — Pedro Sales, desenvolvedor full stack">
+</picture>
 
-> Software que nasce de um problema real e chega até quem precisa usar.
+<a href="https://salles.dev.br"><img alt="Portfólio" src="https://img.shields.io/badge/PORTFÓLIO-111111?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"></a>
+<a href="https://www.linkedin.com/in/pedro-sales-00090a274/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge"></a>
+<a href="mailto:xs.salles@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/CONTATO-111111?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
 
-Eu sou Pedro Sales, desenvolvedor full stack. Gosto de entender o que está travando uma operação, desenhar uma experiência simples e construir a tecnologia por trás dela — da primeira tela à produção.
+</div>
 
-A Salles Dev é onde reúno esse jeito de criar: produto, engenharia e automação trabalhando juntos.
+## Prazer, sou o Pedro.
 
-Bora construir.
+Desenvolvedor full stack. Construo produtos digitais da interface à infraestrutura, conectando engenharia, design e automação para resolver problemas reais.
 
----
+<table width="100%">
+<tr><td width="50%"><h3>Full Stack</h3>Aplicações web, APIs e regras de negócio.</td><td width="50%"><h3>Produto & Design</h3>Interfaces acessíveis, fluxos e experiência de uso.</td></tr>
+<tr><td><h3>Automação</h3>n8n, webhooks e integração entre sistemas.</td><td><h3>Dados & Engenharia</h3>Arquitetura, bancos de dados e infraestrutura.</td></tr>
+</table>
 
-## Por onde começar
+## Technology stack
 
-Três caminhos. Escolhe o que faz mais sentido pra você.
+<table>
+<tr><td><strong>Interfaces</strong></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,angular,tailwind&amp;theme=dark"><img src="https://skillicons.dev/icons?i=react,nextjs,ts,angular,tailwind&amp;theme=light" alt="react, nextjs, ts, angular, tailwind" height="42"></picture></td></tr>
+<tr><td><strong>Back-end</strong></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,nestjs,python,java,dotnet&amp;theme=dark"><img src="https://skillicons.dev/icons?i=nodejs,nestjs,python,java,dotnet&amp;theme=light" alt="nodejs, nestjs, python, java, dotnet" height="42"></picture></td></tr>
+<tr><td><strong>Dados & infraestrutura</strong></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,linux&amp;theme=dark"><img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,linux&amp;theme=light" alt="postgres, mysql, redis, docker, linux" height="42"></picture></td></tr>
+<tr><td><strong>Ferramentas</strong></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,figma,vercel&amp;theme=dark"><img src="https://skillicons.dev/icons?i=git,github,githubactions,figma,vercel&amp;theme=light" alt="git, github, githubactions, figma, vercel" height="42"></picture></td></tr>
+<tr><td><strong>Automação</strong></td><td><img src="https://img.shields.io/badge/n8n-111111?style=for-the-badge&amp;logo=n8n&amp;logoColor=white" alt="n8n"></td></tr>
+</table>
 
-### Conhecer meu trabalho
+## Selected work
 
-Meu portfólio é a porta de entrada: [salles.dev.br](https://salles.dev.br).
+<table width="100%">
+<tr><td width="33%"><h3><a href="https://github.com/xsalles/mirro">MIRRO ↗</a></h3>Provador virtual e guarda-roupa digital local-first.<br><br><code>3D</code> <code>TypeScript</code></td><td width="33%"><h3>PlakaLink</h3>Conectando negócios e clientes por NFC e QR Code.<br><br><code>Full Stack</code> <code>NFC</code></td><td width="33%"><h3>Vitta-One</h3>Gestão clínica, agendas e jornadas de atendimento.<br><br><code>React</code> <code>APIs</code></td></tr>
+</table>
 
-### Explorar o código
+<a href="https://github.com/xsalles?tab=repositories">Explorar repositórios ↗</a>
 
-Projetos, experimentos e o que estou aprendendo ficam nos [meus repositórios](https://github.com/xsalles?tab=repositories).
+## Professional journey
 
-### Conversar sobre uma ideia
+**Desenvolvedor de Sistemas** — Kiraly Advocacia  
+Sistemas internos, integrações e automações.
 
-Me chama pelo [LinkedIn](https://www.linkedin.com/in/pedro-sales-00090a274/) ou por [e-mail](mailto:xs.salles@gmail.com).
+**Sistemas de Informação** — Faculdade Impacta  
+Graduação em andamento.
 
----
+**Desenvolvimento de Sistemas** — SENAI Suíço-Brasileira  
+Formação técnica.
 
-## O que eu construo
+## Always building
 
-**Produtos web** — interfaces que fazem sentido pra quem usa, fluxos completos, responsividade e acessibilidade. React, Next.js, Angular e TypeScript são algumas das ferramentas que uso.
+<div align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github.com/xsalles/xsalles/raw/refs/heads/output/github-contribution-grid-snake-dark.svg">
+<img alt="Animação das contribuições reais do GitHub" src="https://github.com/xsalles/xsalles/raw/refs/heads/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
 
-**Back-end e dados** — APIs, autenticação, permissões, regras de negócio, integrações e bancos de dados. Trabalho com Node.js, NestJS, Python, C#/.NET e PostgreSQL, entre outras tecnologias.
-
-**Automação** — processos conectados, webhooks, n8n e integrações que tiram trabalho repetitivo do caminho.
-
-**Operação e entrega** — Docker, Linux, Git, CI/CD e o cuidado necessário para uma aplicação continuar funcionando depois do deploy.
-
----
-
-## Projetos em movimento
-
-**[MIRRO](https://github.com/xsalles/mirro)** — um guarda-roupa digital e provador virtual *local-first*, explorando reconstrução 3D, simulação de tecidos e processamento no navegador.
-
-**PlakaLink** — um produto que aproxima negócios e clientes com NFC e QR Code, conectando a experiência física a serviços digitais.
-
-**Vitta-One** — uma plataforma de gestão clínica com jornadas para recepção, médicos e pacientes, agenda, atendimento e controle de acesso.
-
-Cada projeto resolve um problema diferente. O que eles têm em comum é a preocupação com a experiência inteira, não só com uma tela ou uma API.
-
----
-
-## A ideia por trás da Salles Dev
-
-Código não é o produto final. É o meio.
-
-Uma solução boa precisa ser compreensível pra quem usa, confiável pra quem depende dela e sustentável pra quem vai mantê-la. Por isso, gosto de participar do processo inteiro: entender a necessidade, pensar a interface, modelar a lógica, implementar e melhorar a partir do uso real.
-
-Não me interessa complicar algo só pra parecer sofisticado. Me interessa fazer funcionar bem.
-
----
-
-## Como eu penso um projeto
-
-**Problema** — antes de escolher a stack, entender quem precisa da solução e por quê.
-
-**Experiência** — organizar fluxos, conteúdo e interações para reduzir atrito. Acessibilidade não entra só no final.
-
-**Engenharia** — dados, segurança, permissões, testes e integrações precisam sustentar a experiência.
-
-**Evolução** — entregar, observar, corrigir e continuar melhorando. Um sistema não termina no primeiro deploy.
+<a href="https://github.com/xsalles"><img width="49%" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=xsalles&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;rank_icon=github"></a>
+<a href="https://github.com/xsalles?tab=repositories"><img width="49%" alt="Linguagens dos repositórios públicos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xsalles&amp;layout=compact&amp;theme=transparent&amp;hide_border=true"></a>
+</div>
 
 ---
 
-## Fora do editor
+<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/logo.svg"><img src="./assets/logo-light.svg" width="64" alt="Logo original XS"></picture>
 
-Sou técnico em Desenvolvimento de Sistemas pelo SENAI Suíço-Brasileira e estudante de Sistemas de Informação na Faculdade Impacta, em São Paulo.
+<strong>Software com intenção.</strong>
 
-Gosto de experimentar ideias, estudar tecnologias e transformar projetos que começam pequenos em algo útil de verdade.
-
----
-
-## Quando precisar
-
-**Portfólio:** [salles.dev.br](https://salles.dev.br)  
-**GitHub:** [@xsalles](https://github.com/xsalles)  
-**LinkedIn:** [Pedro Sales](https://www.linkedin.com/in/pedro-sales-00090a274/)  
-**E-mail:** [xs.salles@gmail.com](mailto:xs.salles@gmail.com)
-
-*Salles Dev. Software com intenção.*
+<a href="https://salles.dev.br">salles.dev.br ↗</a>
+</div>
