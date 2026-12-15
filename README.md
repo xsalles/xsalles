@@ -1,123 +1,79 @@
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero/hero-dark.svg">
-  <img src="./assets/hero/hero-light.svg" width="760" alt="Pedro Sales — Salles Dev — Full Stack Developer">
-</picture>
-
-[Portfólio](https://salles.dev.br) · [LinkedIn](https://www.linkedin.com/in/pedro-henrique-moreira-sales) · [Contato](mailto:xs.salles@gmail.com)
-
+  <a href="https://salles.dev.br">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/xs-dark.svg">
+      <img src="./assets/brand/xs-light.svg" width="140" alt="Salles Dev — XS">
+    </picture>
+  </a>
+  <h1>Pedro Sales</h1>
+  <p><strong>Full Stack Developer · Salles Dev</strong></p>
+  <p>São Paulo, Brasil</p>
+  <p>
+    <a href="https://salles.dev.br">Portfólio</a> ·
+    <a href="https://www.linkedin.com/in/pedro-henrique-moreira-sales">LinkedIn</a> ·
+    <a href="mailto:xs.salles@gmail.com">E-mail</a>
+  </p>
 </div>
 
-# Pedro Sales
+## Sobre mim
 
-Sou desenvolvedor full stack. Construo sistemas e produtos digitais da interface à infraestrutura, conectando engenharia, design e automação para resolver problemas reais.
+Desenvolvedor Full Stack com foco em sistemas, produtos digitais e automação. Trabalho da interface à infraestrutura, conectando engenharia de software e design.
 
-## What I build
+- Desenvolvedor de Sistemas na Kiraly Advocacia.
+- Graduando em Sistemas de Informação na Faculdade Impacta.
+- Técnico em Desenvolvimento de Sistemas pelo SENAI Suíço-Brasileira.
+- Interesse em arquitetura de software, integrações, dados e UI/UX.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/services/bento-dark.svg">
-  <img src="./assets/services/bento-light.svg" width="760" alt="Full stack; product design e UI/UX; automação e integrações; APIs e arquitetura; dados; infraestrutura e DevOps.">
-</picture>
+## Tech stack
 
-<details>
-<summary>Áreas de atuação em texto</summary>
+**Frontend**
 
-- Full Stack Development — interfaces, APIs e sistemas.
-- Product Design e UI/UX — experiência, fluxos e interfaces.
-- Automação e integrações — n8n e webhooks.
-- Arquitetura — contratos, domínio e APIs.
-- Dados — modelagem, SQL e persistência.
-- Infraestrutura e DevOps — containers, CI/CD e Linux.
+<img src="./assets/stack/icons/react.svg" width="32" height="32" alt="React" title="React"> <img src="./assets/stack/icons/nextdotjs.svg" width="32" height="32" alt="Next.js" title="Next.js"> <img src="./assets/stack/icons/typescript.svg" width="32" height="32" alt="TypeScript" title="TypeScript"> <img src="./assets/stack/icons/javascript.svg" width="32" height="32" alt="JavaScript" title="JavaScript"> <img src="./assets/stack/icons/angular.svg" width="32" height="32" alt="Angular" title="Angular"> <img src="./assets/stack/icons/tailwindcss.svg" width="32" height="32" alt="Tailwind CSS" title="Tailwind CSS">
 
-</details>
+React · Next.js · TypeScript · JavaScript · Angular · Tailwind CSS
 
-## Technology stack
+**Backend**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack/stack-dark.svg">
-  <img src="./assets/stack/stack-light.svg" width="760" alt="React, Next.js, TypeScript, JavaScript, Angular, Tailwind CSS, Node.js, NestJS, Python, Java, Spring Boot, C#, .NET, PostgreSQL, MySQL, SQL Server, Redis, Docker, Linux, Git, GitHub, GitHub Actions, Vercel, n8n, Figma, OpenAI">
-</picture>
+<img src="./assets/stack/icons/nodedotjs.svg" width="32" height="32" alt="Node.js" title="Node.js"> <img src="./assets/stack/icons/nestjs.svg" width="32" height="32" alt="NestJS" title="NestJS"> <img src="./assets/stack/icons/python.svg" width="32" height="32" alt="Python" title="Python"> <img src="./assets/stack/icons/java.svg" width="32" height="32" alt="Java" title="Java"> <img src="./assets/stack/icons/springboot.svg" width="32" height="32" alt="Spring Boot" title="Spring Boot"> <img src="./assets/stack/icons/csharp.svg" width="32" height="32" alt="C#" title="C#"> <img src="./assets/stack/icons/dotnet.svg" width="32" height="32" alt=".NET" title=".NET">
 
-<details>
-<summary>Tecnologias por especialidade (texto)</summary>
+Node.js · NestJS · Python · Java · Spring Boot · C# · .NET
 
-- **FRONTEND:** React, Next.js, TypeScript, JavaScript, Angular, Tailwind CSS.
-- **BACKEND:** Node.js, NestJS, Python, Java, Spring Boot, C#, .NET.
-- **DADOS:** PostgreSQL, MySQL, SQL Server, Redis.
-- **INFRAESTRUTURA:** Docker, Linux, Git, GitHub, GitHub Actions, Vercel.
-- **AUTOMAÇÃO & DESIGN:** n8n, Figma, OpenAI.
+**Banco de dados**
 
-</details>
+<img src="./assets/stack/icons/postgresql.svg" width="32" height="32" alt="PostgreSQL" title="PostgreSQL"> <img src="./assets/stack/icons/mysql.svg" width="32" height="32" alt="MySQL" title="MySQL"> <img src="./assets/stack/icons/microsoftsqlserver.svg" width="32" height="32" alt="SQL Server" title="SQL Server"> <img src="./assets/stack/icons/redis.svg" width="32" height="32" alt="Redis" title="Redis">
 
-## Selected work
+PostgreSQL · MySQL · SQL Server · Redis
 
-<a href="https://github.com/xsalles/mirro">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/mirro-dark.svg">
-  <img src="./assets/projects/mirro-light.svg" width="760" alt="MIRRO — diagrama técnico de captura, malha e simulação 3D">
-</picture>
-</a>
+**DevOps e ferramentas**
 
-**[MIRRO](https://github.com/xsalles/mirro)** — experimento de provador virtual determinístico e guarda-roupa local-first. Next.js, TypeScript, Three.js e WebAssembly.
+<img src="./assets/stack/icons/docker.svg" width="32" height="32" alt="Docker" title="Docker"> <img src="./assets/stack/icons/linux.svg" width="32" height="32" alt="Linux" title="Linux"> <img src="./assets/stack/icons/git.svg" width="32" height="32" alt="Git" title="Git"> <img src="./assets/stack/icons/github.svg" width="32" height="32" alt="GitHub" title="GitHub"> <img src="./assets/stack/icons/githubactions.svg" width="32" height="32" alt="GitHub Actions" title="GitHub Actions"> <img src="./assets/stack/icons/vercel.svg" width="32" height="32" alt="Vercel" title="Vercel"> <img src="./assets/stack/icons/n8n.svg" width="32" height="32" alt="n8n" title="n8n"> <img src="./assets/stack/icons/figma.svg" width="32" height="32" alt="Figma" title="Figma"> <img src="./assets/stack/icons/openai.svg" width="32" height="32" alt="OpenAI" title="OpenAI">
 
-<a href="https://github.com/xsalles/inventrix-frontEnd">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/inventrix-dark.svg">
-  <img src="./assets/projects/inventrix-light.svg" width="760" alt="Inventrix — diagrama técnico de monitoramento">
-</picture>
-</a>
+Docker · Linux · Git · GitHub · GitHub Actions · Vercel · n8n · Figma · OpenAI
 
-**[Inventrix](https://github.com/xsalles/inventrix-frontEnd)** — monitoramento em tempo real; interface Next.js e React.
+## Projetos
 
-*As ilustrações são diagramas técnicos, não capturas das aplicações.*
+- **[MIRRO](https://github.com/xsalles/mirro)** — guarda-roupa digital local-first e provador virtual determinístico. Next.js, TypeScript, Three.js e WebAssembly.
+- **[Inventrix](https://github.com/xsalles/inventrix-frontEnd)** — interface para monitoramento em tempo real. Next.js e React.
 
-[Explorar repositórios públicos](https://github.com/xsalles?tab=repositories)
+[Ver todos os repositórios](https://github.com/xsalles?tab=repositories)
 
-## Professional journey
+## GitHub activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/experience/journey-dark.svg">
-  <img src="./assets/experience/journey-light.svg" width="760" alt="Timeline: Kiraly Advocacia, TIVIT, ToqueAi, Inventrix, Faculdade Impacta e SENAI Suíço-Brasileira.">
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/analytics-dark.svg">
+    <img src="./assets/analytics/analytics-light.svg" width="760" alt="Indicadores de atividade do GitHub">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/activity-dark.svg">
+    <img src="./assets/contributions/activity-light.svg" width="760" alt="Histórico de contribuições do GitHub">
+  </picture>
+</div>
 
-<details>
-<summary>Trajetória em texto</summary>
-
-- **Kiraly Advocacia** — Desenvolvedor de Sistemas Jr. (MAI 2026 — PRESENTE).
-- **TIVIT** — Front-end e UI/UX · projeto acadêmico (SET 2025 — JAN 2026).
-- **ToqueAi** — Front-end Developer · freelance (JUN — JUL 2025).
-- **Inventrix** — Full Stack Developer · freelance (MAI — JUL 2025).
-- **Faculdade Impacta** — Sistemas de Informação (FORMAÇÃO).
-- **SENAI Suíço-Brasileira** — Técnico em Desenvolvimento de Sistemas (FORMAÇÃO).
-
-</details>
-
-## Always building
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/activity-dark.svg">
-  <img src="./assets/contributions/activity-light.svg" width="760" alt="Histórico real de contribuições do GitHub em escala de cinza, com período e total indicados na imagem.">
-</picture>
-
-[Contribuições sem animação — tema escuro](./assets/contributions/static-dark.svg) · [tema claro](./assets/contributions/static-light.svg) · [Perfil no GitHub](https://github.com/xsalles)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/analytics-dark.svg">
-  <img src="./assets/analytics/analytics-light.svg" width="760" alt="Indicadores reais do GitHub: contribuições e pull requests; após atualização, também contribuições de commits, repositórios públicos e linguagens principais.">
-</picture>
+[Ver contribuições sem animação](./assets/contributions/static-dark.svg)
 
 ---
 
 <div align="center">
-
-<a href="https://salles.dev.br">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer/footer-dark.svg">
-  <img src="./assets/footer/footer-light.svg" width="760" alt="Salles Dev — software com intenção">
-</picture>
-</a>
-
-[Portfólio](https://salles.dev.br) · [LinkedIn](https://www.linkedin.com/in/pedro-henrique-moreira-sales) · [E-mail](mailto:xs.salles@gmail.com)
-
+  <a href="https://salles.dev.br"><strong>salles.dev</strong></a> — Software com intenção.
 </div>
