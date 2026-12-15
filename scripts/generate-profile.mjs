@@ -23,7 +23,10 @@ if(nodes.length!==u.repositories.totalCount)throw new Error('Incomplete public r
 const lang=new Map();for(const r of nodes){if(r?.primaryLanguage?.name){const name=r.primaryLanguage.name;lang.set(name,(lang.get(name)||0)+1);}}
 const ranked=[...lang].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,5);
 const levels=['NONE','FIRST_QUARTILE','SECOND_QUARTILE','THIRD_QUARTILE','FOURTH_QUARTILE'];
-const dates=cal.weeks.flatMap(w=>w.contributionDays.map(d=>d.date));if(dates.some(d=>!/^\d{4}-\d{2}-\d{2}$/.test(d)))throw new Error('Invalid contribution dates');
+const days=cal.weeks.flatMap(w=>w.contributionDays);
+if(days.length<350||days.length>366||new Set(days.map(d=>d.date)).size!==days.length||days.some(d=>!Number.isInteger(d.contributionCount)||d.contributionCount<0))throw new Error('Incomplete or invalid calendar');
+if(days.reduce((sum,d)=>sum+d.contributionCount,0)!==cal.totalContributions)throw new Error('Calendar total does not match daily counts');
+const dates=days.map(d=>d.date);if(dates.some(d=>!/^\d{4}-\d{2}-\d{2}$/.test(d)))throw new Error('Invalid contribution dates');
 const esc=v=>String(v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const svg=(h,title,b)=>'<svg xmlns="http://www.w3.org/2000/svg" width="760" height="'+h+'" viewBox="0 0 760 '+h+'" role="img" aria-label="'+esc(title)+'"><title>'+esc(title)+'</title>'+b+'</svg>';
 const txt=(x,y,v,size,weight,color,extra='')=>'<text x="'+x+'" y="'+y+'" font-family="Inter,Arial,sans-serif" font-size="'+size+'" font-weight="'+weight+'" fill="'+color+'" '+extra+'>'+esc(v)+'</text>';

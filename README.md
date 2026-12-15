@@ -20,6 +20,18 @@ Sou desenvolvedor full stack. Construo sistemas e produtos digitais da interface
   <img src="./assets/services/bento-light.svg" width="760" alt="Full stack; product design e UI/UX; automação e integrações; APIs e arquitetura; dados; infraestrutura e DevOps.">
 </picture>
 
+<details>
+<summary>Áreas de atuação em texto</summary>
+
+- Full Stack Development — interfaces, APIs e sistemas.
+- Product Design e UI/UX — experiência, fluxos e interfaces.
+- Automação e integrações — n8n e webhooks.
+- Arquitetura — contratos, domínio e APIs.
+- Dados — modelagem, SQL e persistência.
+- Infraestrutura e DevOps — containers, CI/CD e Linux.
+
+</details>
+
 ## Technology stack
 
 <picture>
@@ -85,14 +97,14 @@ Sou desenvolvedor full stack. Construo sistemas e produtos digitais da interface
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/activity-dark.svg">
-  <img src="./assets/contributions/activity-light.svg" width="760" alt="Histórico real de contribuições do GitHub em escala de cinza.">
+  <img src="./assets/contributions/activity-light.svg" width="760" alt="Histórico real de contribuições do GitHub em escala de cinza, com período e total indicados na imagem.">
 </picture>
 
-[Versão estática das contribuições (sem movimento)](./assets/contributions/static-dark.svg) · [Perfil no GitHub](https://github.com/xsalles)
+[Contribuições sem animação — tema escuro](./assets/contributions/static-dark.svg) · [tema claro](./assets/contributions/static-light.svg) · [Perfil no GitHub](https://github.com/xsalles)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/analytics-dark.svg">
-  <img src="./assets/analytics/analytics-light.svg" width="760" alt="Indicadores reais do GitHub, com período e escopo identificados.">
+  <img src="./assets/analytics/analytics-light.svg" width="760" alt="Indicadores reais do GitHub: contribuições e pull requests; após atualização, também contribuições de commits, repositórios públicos e linguagens principais.">
 </picture>
 
 ---
